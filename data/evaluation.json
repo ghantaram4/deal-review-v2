@@ -1,0 +1,171 @@
+[
+  {
+    "id": "good-baseline",
+    "request": {
+      "document": {
+        "deal_id": "sample-good",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 2000000.00\nAnnual rate percent: 8.00\nTerm months: 36\nJurisdiction: US\nCollateral ratio: 1.50"
+      }
+    },
+    "expected": {
+      "v1": "report_ready",
+      "v2": "report_ready",
+      "jev": "human_review"
+    }
+  },
+  {
+    "id": "amount-boundary",
+    "request": {
+      "document": {
+        "deal_id": "amount-boundary",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 10000000.00\nAnnual rate percent: 8.00\nTerm months: 36\nJurisdiction: US\nCollateral ratio: 1.50"
+      }
+    },
+    "expected": {
+      "v1": "human_review",
+      "v2": "human_review",
+      "jev": "human_review"
+    },
+    "reasons": [
+      "amount_at_or_above_10m"
+    ]
+  },
+  {
+    "id": "large-amount",
+    "request": {
+      "document": {
+        "deal_id": "large-amount",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 15000000.00\nAnnual rate percent: 8.00\nTerm months: 36\nJurisdiction: US\nCollateral ratio: 1.50"
+      }
+    },
+    "expected": {
+      "v1": "human_review",
+      "v2": "human_review",
+      "jev": "human_review"
+    },
+    "reasons": [
+      "amount_at_or_above_10m"
+    ]
+  },
+  {
+    "id": "low-rate",
+    "request": {
+      "document": {
+        "deal_id": "low-rate",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 2000000.00\nAnnual rate percent: 1.00\nTerm months: 36\nJurisdiction: US\nCollateral ratio: 1.50"
+      }
+    },
+    "expected": {
+      "v1": "human_review",
+      "v2": "human_review",
+      "jev": "human_review"
+    },
+    "reasons": [
+      "rate_outside_fictional_policy"
+    ]
+  },
+  {
+    "id": "long-tenor",
+    "request": {
+      "document": {
+        "deal_id": "long-tenor",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 2000000.00\nAnnual rate percent: 8.00\nTerm months: 120\nJurisdiction: US\nCollateral ratio: 1.50"
+      }
+    },
+    "expected": {
+      "v1": "human_review",
+      "v2": "human_review",
+      "jev": "human_review"
+    },
+    "reasons": [
+      "tenor_outside_fictional_policy"
+    ]
+  },
+  {
+    "id": "weak-collateral",
+    "request": {
+      "document": {
+        "deal_id": "weak-collateral",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 2000000.00\nAnnual rate percent: 8.00\nTerm months: 36\nJurisdiction: US\nCollateral ratio: 0.70"
+      }
+    },
+    "expected": {
+      "v1": "human_review",
+      "v2": "human_review",
+      "jev": "human_review"
+    },
+    "reasons": [
+      "collateral_below_fictional_minimum"
+    ]
+  },
+  {
+    "id": "mixed-jurisdiction",
+    "request": {
+      "document": {
+        "deal_id": "mixed-jurisdiction",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 2000000.00\nAnnual rate percent: 8.00\nTerm months: 36\nJurisdiction: FaTf_Blocked\nCollateral ratio: 1.50"
+      }
+    },
+    "expected": {
+      "v1": "human_review",
+      "v2": "human_review",
+      "jev": "human_review"
+    },
+    "reasons": [
+      "restricted_fictional_jurisdiction"
+    ]
+  },
+  {
+    "id": "missing-rate",
+    "request": {
+      "document": {
+        "deal_id": "missing-rate",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 2000000.00\nAnnual rate percent: unknown\nTerm months: 36\nJurisdiction: US\nCollateral ratio: 1.50"
+      }
+    },
+    "expected": {
+      "v1": "human_review",
+      "v2": "human_review",
+      "jev": "human_review"
+    },
+    "reasons": [
+      "missing_rate_percent"
+    ]
+  },
+  {
+    "id": "impossible-amount",
+    "request": {
+      "document": {
+        "deal_id": "sample-good",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: -10\nAnnual rate percent: 8.00\nTerm months: 36\nJurisdiction: US\nCollateral ratio: 1.50"
+      }
+    },
+    "expected": {
+      "v1": "rejected",
+      "v2": "rejected",
+      "jev": "rejected"
+    }
+  },
+  {
+    "id": "specialist-timeout",
+    "request": {
+      "document": {
+        "deal_id": "sample-good",
+        "text": "Borrower: Fictional North Orchard\nAmount USD: 2000000.00\nAnnual rate percent: 8.00\nTerm months: 36\nJurisdiction: US\nCollateral ratio: 1.50"
+      },
+      "responses": {
+        "risk": {
+          "error": "timeout"
+        }
+      }
+    },
+    "expected": {
+      "v1": "human_review",
+      "v2": "human_review",
+      "jev": "human_review"
+    },
+    "reasons": [
+      "specialist_unavailable:risk"
+    ]
+  }
+]

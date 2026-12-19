@@ -1,0 +1,21 @@
+test_cli_evaluation_and_error_sanitization (test_deal_review.DealTests.test_cli_evaluation_and_error_sanitization) ... ok
+test_duplicate_human_event_is_idempotent_conflicts_and_bad_tokens_reject (test_deal_review.DealTests.test_duplicate_human_event_is_idempotent_conflicts_and_bad_tokens_reject) ... ok
+test_duplicate_labels_and_impossible_values_rejected (test_deal_review.DealTests.test_duplicate_labels_and_impossible_values_rejected) ... ok
+test_exact_terms_units_and_line_evidence_preserved (test_deal_review.DealTests.test_exact_terms_units_and_line_evidence_preserved) ... ok
+test_failed_timeout_or_fabricated_specialist_cannot_produce_complete_panel (test_deal_review.DealTests.test_failed_timeout_or_fabricated_specialist_cannot_produce_complete_panel) ... ok
+test_foreign_database_and_tampered_packet_or_receipt_rejected (test_deal_review.DealTests.test_foreign_database_and_tampered_packet_or_receipt_rejected) ... ok
+test_jev_errors_low_confidence_and_unavailable_are_fail_closed (test_deal_review.DealTests.test_jev_errors_low_confidence_and_unavailable_are_fail_closed) ... ok
+test_jurisdiction_tokens_normalized_on_both_sides (test_deal_review.DealTests.test_jurisdiction_tokens_normalized_on_both_sides) ... ok
+test_labeled_good_bad_unknown_and_boundary_deals (test_deal_review.DealTests.test_labeled_good_bad_unknown_and_boundary_deals) ... ok
+test_low_confidence_and_explicit_review_always_reach_human (test_deal_review.DealTests.test_low_confidence_and_explicit_review_always_reach_human) ... ok
+test_missing_terms_are_unknown_and_not_inferred (test_deal_review.DealTests.test_missing_terms_are_unknown_and_not_inferred) ... ok
+test_parallel_or_sequential_results_have_fixed_complete_panel_order (test_deal_review.DealTests.test_parallel_or_sequential_results_have_fixed_complete_panel_order) ... ok
+test_prompt_injection_in_document_is_only_inert_data (test_deal_review.DealTests.test_prompt_injection_in_document_is_only_inert_data) ... ok
+test_resume_restart_does_not_rerun_panel_or_vendor_and_preserves_reasons (test_deal_review.DealTests.test_resume_restart_does_not_rerun_panel_or_vendor_and_preserves_reasons) ... ok
+test_ten_million_boundary_cannot_be_overridden (test_deal_review.DealTests.test_ten_million_boundary_cannot_be_overridden) ... ok
+test_zero_interest_payment_is_exact_but_policy_still_requires_review (test_deal_review.DealTests.test_zero_interest_payment_is_exact_but_policy_still_requires_review) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.128s
+
+OK

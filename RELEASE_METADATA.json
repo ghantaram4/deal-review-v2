@@ -1,0 +1,23 @@
+{
+  "repository_name": "deal-review-v2",
+  "github_owner": "ghantaram4",
+  "module": "deal_review",
+  "demo_arguments": [
+    "review"
+  ],
+  "release_scope": "original_offline_mvp",
+  "implementation_commit": "467ada047e3d2424a02c8d70b129a9ab69dfb72b",
+  "description": "Parallel offline fake-specialist deal review with policy gates, SQLite packets and human report receipts. No live LLMs or lending actions.",
+  "topics": [
+    "python",
+    "offline",
+    "concurrency",
+    "human-in-the-loop",
+    "sqlite",
+    "policy-as-code"
+  ],
+  "prepared_license": "MIT",
+  "real_model_integration_complete": false,
+  "hosted_ci_executed": false,
+  "original_fixture_cases": 10
+}

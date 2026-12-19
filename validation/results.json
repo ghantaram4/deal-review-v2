@@ -1,0 +1,80 @@
+{
+  "workspace": "D:\\AI_Portfolio_13_Project_Kit\\portfolio_implementation\\deal-review-v2",
+  "python": "3.11.9",
+  "tests_run": 16,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful": true,
+  "evaluation_exit_code": 0,
+  "evaluation": {
+    "cases": 10,
+    "passed": 10,
+    "outcomes": [
+      {
+        "id": "good-baseline",
+        "passed": true
+      },
+      {
+        "id": "amount-boundary",
+        "passed": true
+      },
+      {
+        "id": "large-amount",
+        "passed": true
+      },
+      {
+        "id": "low-rate",
+        "passed": true
+      },
+      {
+        "id": "long-tenor",
+        "passed": true
+      },
+      {
+        "id": "weak-collateral",
+        "passed": true
+      },
+      {
+        "id": "mixed-jurisdiction",
+        "passed": true
+      },
+      {
+        "id": "missing-rate",
+        "passed": true
+      },
+      {
+        "id": "impossible-amount",
+        "passed": true
+      },
+      {
+        "id": "specialist-timeout",
+        "passed": true
+      }
+    ],
+    "dataset_id": "326c3da0d9030cb8b5ac723f483485b5b2f35dadf0f6025e6988625a697ef71e",
+    "edition": "v2",
+    "policy_version": "original-fictional-deal-policy-v1",
+    "limit": "Fictional deterministic policy/fake panel tests; not lending accuracy, real legal compliance or real Jev performance."
+  },
+  "guard_events": {
+    "network": 0,
+    "process": 0,
+    "outside_write": 0,
+    "secret_read": 0
+  },
+  "source_frozen": true,
+  "sha256": {
+    ".gitignore": "a0e0986b74a666bef996f2a4d2788321aa0cf3eb8f79d1440ebf3956fa3cd59f",
+    "deal_review.py": "76d189867ccf187e160699c58333cfbf3d9b213e379fe21c0f9ffd3ec5b3d747",
+    "DEVELOPMENT_CHECKLIST.md": "f016b6a865e2b1de29c879dc1bb29c78e8416a5d0f6cad437b0b6d0bd53adebf",
+    "NOT_READY_FOR_PUBLICATION": "17764c5a223c5ea22b1b4cee2c6da21991abc1053b7af6f55cc5cbbb0b8d3c0e",
+    "PROJECT_BRIEF.md": "53968bba918ccfa187c70bf9e95ad51bfd2a073426aa1fa37327e082eacd9d02",
+    "README.md": "f115a806f434892b0095b704da289264584504cebc831b5e336d7971bec8f7bb",
+    "REFERENCE_PROVENANCE.md": "25c679f2de60b45ac5d6fc9580997db60912ff6906d155cecb8d66e78b7a776f",
+    "data/evaluation.json": "0e67c738477c14927f3cf468cfb2ddbbbb3394e4146ac2cba5e0bb8807757d59",
+    "data/good.json": "b539eec856350575659758353e00d2b59b81e8b219d4eeda17024bc1ca2e6dd8",
+    "data/vendor_generate_report.json": "5926e5eaef6efc064bb78c1971b0ff7e53e52282e56a90f046e84a699f6c24d8",
+    "tests/test_deal_review.py": "1777e942cde09771e4539018194661ccdf97b10ff32f546ff50432ba0ab96c3f"
+  }
+}
